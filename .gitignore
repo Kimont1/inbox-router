@@ -1,0 +1,4 @@
+__pycache__/
+report.csv
+*.eml
+!samples/[1-4].eml
